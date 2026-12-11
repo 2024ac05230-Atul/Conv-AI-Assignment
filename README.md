@@ -69,7 +69,7 @@ The paraphrase diagnostic may return code 1 when the planner misses an intent. T
 | Member | BITS ID | GitHub | Branch and assignment | Reviewer of this PR |
 |---|---|---|---|---|
 | Atul Kumar Goel | 2024AC05230 | 2024ac05230-Atul | [atul/dialogue-restart](https://github.com/2024ac05230-Atul/Conv-AI-Assignment/tree/atul/dialogue-restart) | Vivek |
-| Ashish Gupta | 2025AA05576 | ashishbits2025 | [ashish/tool-transactions](https://github.com/2024ac05230-Atul/Conv-AI-Assignment/tree/ashish/tool-transactions) | Atul |
+| Ashish Gupta | 2025AA05576 | 2025AA05576-ashish | [ashish/tool-transactions](https://github.com/2024ac05230-Atul/Conv-AI-Assignment/tree/ashish/tool-transactions) | Atul |
 | Shaifali Garg | 2025AA05574 | 2025aa05574 | [shaifali/planner-memory](https://github.com/2024ac05230-Atul/Conv-AI-Assignment/tree/shaifali/planner-memory) | Ashish |
 | Vivek Sharma | 2025AA05588 | 2025a05588-vivek | [vivek/evaluation](https://github.com/2024ac05230-Atul/Conv-AI-Assignment/tree/vivek/evaluation) | Shaifali |
 

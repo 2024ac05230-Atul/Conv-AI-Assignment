@@ -1,13 +1,13 @@
 ServiceMate V11 | Check-in and 16-minute demo
-Group 118 | Leader and LMS uploader: Atul Kumar Goel (2024AC05230)
+Group 118 | Leader and LMS uploader: Ashish Gupta (2025AA05576)
 
 Check-in workflow
 
 Each member accepts their GitHub invitation and works from the latest main branch under their own account. Start a branch for one real improvement or regression test in the area below. Stage only the files you intentionally changed, run the relevant check, and open a PR into main. Record the PR URL and commit SHA in the contribution matrix after the PR exists. The assigned peer reviewer should leave review feedback or approval on the PR.
 
 Example for a new checkout:
-  git clone https://github.com/2024ac05230-Atul/ServiceMate_Apartment_Society_Helpdesk.git
-  cd ServiceMate_Apartment_Society_Helpdesk
+  git clone https://github.com/2024ac05230-Atul/Conv-AI-Assignment.git
+  cd Conv-AI-Assignment
   git switch <your-branch>
   git status --short
   git add -- <files-you-edited>
@@ -16,7 +16,7 @@ Example for a new checkout:
   git commit -m "<describe-the-change>"
   git push -u origin <your-branch>
 
-Replace the angle-bracket text before running the commands. If a checkout already exists, switch to main and run git pull --ff-only before creating your branch. Use GitHub's Compare & pull request button to request review. Treat main and assignment-1 as shared release refs. Atul coordinates merges and records the exact release commit. Keep the assignment fixture and original logs intact. Use new paths for experiment output. Keep .env, credentials, real personal data and SQLite databases out of Git.
+Replace the angle-bracket text before running the commands. If a checkout already exists, switch to main and run git pull --ff-only before creating your branch. Use GitHub's Compare & pull request button to request review. Treat main and assignment-1 as shared release refs. Ashish coordinates merges and records the exact release commit. Keep the assignment fixture and original logs intact. Use new paths for experiment output. Keep .env, credentials, real personal data and SQLite databases out of Git.
 
 00:00-04:00 | Atul Kumar Goel | 2024AC05230 | 25%
 Branch: atul/dialogue-restart
