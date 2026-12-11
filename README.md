@@ -44,6 +44,8 @@ The hosted Prayogshala runs on 7–8 December predate the T26 date guard. For ho
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the code map and the appendix of the report for verification scope. Source is available in the [ServiceMate GitHub repository](https://github.com/2024ac05230-Atul/Conv-AI-Assignment).
 
+Demo video (12-20 min): [Microsoft Stream recording](https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/2025aa05576_wilp_bits-pilani_ac_in/IQA3TbyKTeuwTp0L_NTVh8p4AVHwS3Qy2u1e6MeP7fNyYXY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rsyMtP). Backup copy: [Google Drive](https://drive.google.com/file/d/1j0W2x1c8TKtUm5yxTF7iG6ARIttBNCGV/view?usp=sharing). Per-member timestamps are in the contribution matrix in section 9 of the report.
+
 ## Review experiments
 
 From the repository directory, with fresh output paths:
