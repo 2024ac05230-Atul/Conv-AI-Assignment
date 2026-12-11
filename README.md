@@ -1,6 +1,6 @@
 # ServiceMate V11
 
-Group 118, AIMLCZG521 Conversational AI. ServiceMate books apartment society facilities, checks maintenance dues, and raises complaints for synthetic resident accounts. The PDF at the ZIP root documents the design, evaluation, and the scope of the supplied evidence.
+Group 118, AIMLCZG521 Conversational AI. ServiceMate books apartment society facilities, checks maintenance dues, and raises complaints for synthetic resident accounts. The [technical report](report.pdf) documents the design, evaluation, and the scope of the supplied evidence.
 
 ## Run locally
 
@@ -32,13 +32,13 @@ python -m servicemate.evidence --output artifacts/recheck_supplemental
 python -m servicemate.release_checks --output artifacts/recheck_quality
 ```
 
-The baseline exits with code 1 because it misses the second request in one case. The fixed workload is `data/test_plan.json`. Current release evidence uses `assignment_` filenames. Earlier review and historical hosted evidence are labeled separately. See [TEST_PATHS.md](TEST_PATHS.md) for the corner-case and negative-path matrix. Older logs preserve the submitted experiments. `artifacts/groq20_v1.json` reconciles the earlier summary to the available raw log.
+The baseline exits with code 1 because it misses the second request in one case. The fixed workload is `data/test_plan.json`. The `assignment_` files preserve earlier runs. The report cites `artifacts/v12_compare/` for the local baseline comparisons and the three dated hosted directories for the December model results. Earlier review and historical hosted evidence are labeled separately. See [TEST_PATHS.md](TEST_PATHS.md) for the corner-case and negative-path matrix. Older logs preserve the submitted experiments. `artifacts/groq20_v1.json` reconciles the earlier summary to the available raw log.
 
 ## Live mode
 
 Install dependencies with `python -m pip install -r requirements.txt`. Copy `.env.example` to `.env`, set a Groq key locally, then run `python -m servicemate.check_groq` and `python -m servicemate.web`. Use `--no-direct-dues` with the evaluation harness for a before/after router comparison. See [GROQ_SETUP.md](GROQ_SETUP.md).
 
-The updated report uses the December Prayogshala experiments. Hosted review logs are in artifacts/hosted_20261207_r1, artifacts/hosted_20261207_r2 (partial) and artifacts/hosted_20261208_r3 (partial), with the console output in hosted_*_console.txt. The Prayogshala run logs are logs/run_20261207_*.jsonl and the nine uncropped screenshots are in evidence/prayogshala_20261207.
+The hosted Prayogshala runs on 7–8 December predate the T26 date guard. For hosted suite selection, divide fallback interpretation calls by all interpretation calls in the same JSONL file (events with `event=llm_call` and `phase=interpret`). Include suites at or below 5%. Report slot-recovery calls separately. The paired dues-router runs used 2.4% fewer input tokens. With routing enabled they passed 38/39 and 36/39 cases. With routing disabled both runs passed 38/39. Hosted review logs are in artifacts/hosted_20261207_r1, artifacts/hosted_20261207_r2 (partial) and artifacts/hosted_20261208_r3 (partial), with the console output in hosted_*_console.txt. The Prayogshala run logs are logs/run_20261207_*.jsonl and the nine uncropped screenshots are in evidence/prayogshala_20261207.
 
 ## Source and submission
 
@@ -78,7 +78,7 @@ The paraphrase diagnostic may return code 1 when the planner misses an intent. T
 ```sh
 python -m servicemate.evaluate --planner workflow_baseline --log logs/x1.jsonl --summary artifacts/x1.json
 python -m servicemate.evaluate --plan data/recovery_comparison.json --planner workflow_baseline --log logs/x2.jsonl --summary artifacts/x2.json
-PYTHONPATH=. python evidence/review/memory_window_comparison.py --heldout --output evidence/review/memory_window_heldout_new
+python -m evidence.review.memory_window_comparison --heldout --output evidence/review/memory_window_heldout_new
 python -m unittest discover -s tests -v
 ```
 
