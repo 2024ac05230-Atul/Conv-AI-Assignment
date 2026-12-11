@@ -1,0 +1,21 @@
+Supplementary evidence reproduction
+Group 118 | V11
+
+Run from the extracted repository directory. Use a fresh path per run.
+  $env:PYTHONPATH=(Get-Location).Path
+  python -B ../evidence/advanced/recovery_and_retrieval.py --output ../strategy_recheck
+
+Tokenized memory
+Install tiktoken and tokenizers. Fetch tokenizer.json from checkpoint
+Qwen/Qwen2.5-0.5B-Instruct, revision 7ae557604adf67be50417f59c2c2f167def9a775.
+The tiktoken o200k_harmony encoding may download its public vocabulary on first use.
+  python -B ../evidence/advanced/tokenized_memory_windows.py --qwen-tokenizer <tokenizer.json> --output ../token_recheck
+The test counts retained text with both tokenizers. It excludes the chat envelope and shared state.
+
+Actual local Qwen
+Install CPU PyTorch and Transformers, and download the named checkpoint from its model card at https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct. Use local_files_only and no remote model code. The runner serves only on loopback and closes the endpoint after evaluation.
+  $env:USE_TF='0'
+  python -B ../evidence/advanced/qwen_local_evaluation.py --model-path <checkpoint-directory> --output ../qwen_pilot --suite pilot
+  python -B ../evidence/advanced/qwen_local_evaluation.py --model-path <checkpoint-directory> --output ../qwen_guard --suite pilot --guard
+  python -B ../evidence/advanced/qwen_local_evaluation.py --model-path <checkpoint-directory> --output ../qwen_recovery --suite recovery --generation-cap 64
+Each request uses real Qwen inference. The adapter validates generated JSON and invokes its existing fallback on failure. The local endpoint does not constrain output to a grammar. A successful task with fallback is a hybrid system result. The guarded trial adds exact memory routing and removes unsupported literal values for booking/cancellation slots. It is an opt-in experimental planner, not a change to the original tagged application. No model weights, credentials or databases are included in the archive.

@@ -1,0 +1,17 @@
+{
+  "window_2": {
+    "passed": 5,
+    "total": 8,
+    "mean_retained_utf8_bytes": 192.38
+  },
+  "window_4": {
+    "passed": 6,
+    "total": 8,
+    "mean_retained_utf8_bytes": 284.75
+  },
+  "typed_summary": {
+    "passed": 8,
+    "total": 8,
+    "mean_retained_utf8_bytes": 43.0
+  }
+}

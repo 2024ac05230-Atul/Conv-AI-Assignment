@@ -1,0 +1,22 @@
+[
+  {
+    "target": 2599,
+    "status": 200,
+    "reply_reserve": 400,
+    "prompt_tokens": 2599,
+    "completion_tokens": 1
+  },
+  {
+    "target": 2600,
+    "status": 200,
+    "reply_reserve": 400,
+    "prompt_tokens": 2600,
+    "completion_tokens": 1
+  },
+  {
+    "target": 2601,
+    "status": 400,
+    "reply_reserve": 400,
+    "model_call": "skipped"
+  }
+]

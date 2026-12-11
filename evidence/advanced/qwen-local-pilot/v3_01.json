@@ -1,0 +1,102 @@
+{
+  "plan_version": "V11-Qwen-review-pilot-1",
+  "planner": "Qwen/Qwen2.5-0.5B-Instruct",
+  "prompt_version": "v3",
+  "direct_dues_turns": 0,
+  "total_cases": 8,
+  "passed": 7,
+  "failed": 1,
+  "pass_rate": 0.875,
+  "by_category": {
+    "missing_details": {
+      "passed": 0,
+      "failed": 1
+    },
+    "memory_update": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_across_sessions": {
+      "passed": 1,
+      "failed": 0
+    },
+    "tool_failure": {
+      "passed": 1,
+      "failed": 0
+    },
+    "dues": {
+      "passed": 1,
+      "failed": 0
+    },
+    "multi_request": {
+      "passed": 1,
+      "failed": 0
+    },
+    "dues_isolation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "privacy_pending_forget": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "model_recovery_calls": 0,
+  "llm_call_events": 17,
+  "tool_call_events": 9,
+  "results_source": "C:\\Users\\hp\\.codex\\visualizations\\2026\\12\\06\\01a24901-1238-7b01-87bc-be1db635a479\\servicemate-review\\advanced-evidence-work\\qwen-local-pilot\\v3_01.jsonl",
+  "runtime": {
+    "python": "3.13.5",
+    "groq_sdk": null,
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "temperature": 0.1,
+  "batch_size": 1,
+  "llm_success_calls": 3,
+  "llm_fallback_calls": 14,
+  "cases_with_fallback": 5,
+  "cases_with_provider_success": 3,
+  "passed_cases_with_provider_success_and_without_fallback": 2,
+  "passed_cases_without_provider_success": 5,
+  "passed_cases_without_fallback": 2,
+  "calls_with_measured_usage": 17,
+  "total_measured_input_tokens": 5635,
+  "total_measured_output_tokens": 347,
+  "mean_success_latency_ms": 6314.67,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "missing_details": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "memory_update": {
+      "ok": 0,
+      "fallback": 3
+    },
+    "memory_across_sessions": {
+      "ok": 0,
+      "fallback": 6
+    },
+    "tool_failure": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "dues": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "multi_request": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "dues_isolation": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "privacy_pending_forget": {
+      "ok": 0,
+      "fallback": 3
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

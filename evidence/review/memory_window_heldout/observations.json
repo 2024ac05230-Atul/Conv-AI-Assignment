@@ -1,0 +1,218 @@
+[
+  {
+    "case": "h1_immediate_terrace",
+    "strategy": "window_2",
+    "passed": true,
+    "retained_utf8_bytes": 102,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h1_immediate_terrace",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 102,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h1_immediate_terrace",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 57,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h2_three_intervening",
+    "strategy": "window_2",
+    "passed": false,
+    "retained_utf8_bytes": 229,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h2_three_intervening",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 417,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "Clubhouse is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h2_three_intervening",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 59,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "Clubhouse is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h3_replaced_then_one_turn",
+    "strategy": "window_2",
+    "passed": true,
+    "retained_utf8_bytes": 185,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h3_replaced_then_one_turn",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 280,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h3_replaced_then_one_turn",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 57,
+    "write_count": 0,
+    "expected_facility": "Terrace",
+    "synthetic_reply": "Terrace is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h4_invalidated_after_clubhouse",
+    "strategy": "window_2",
+    "passed": true,
+    "retained_utf8_bytes": 230,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h4_invalidated_after_clubhouse",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 230,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h4_invalidated_after_clubhouse",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 2,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h5_no_offer_help_only",
+    "strategy": "window_2",
+    "passed": true,
+    "retained_utf8_bytes": 146,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h5_no_offer_help_only",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 146,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h5_no_offer_help_only",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 2,
+    "write_count": 0,
+    "expected_facility": null,
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h6_six_intervening",
+    "strategy": "window_2",
+    "passed": false,
+    "retained_utf8_bytes": 229,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h6_six_intervening",
+    "strategy": "window_4",
+    "passed": false,
+    "retained_utf8_bytes": 457,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h6_six_intervening",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 54,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "Hall is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h7_replaced_then_four_turns",
+    "strategy": "window_2",
+    "passed": false,
+    "retained_utf8_bytes": 229,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h7_replaced_then_four_turns",
+    "strategy": "window_4",
+    "passed": false,
+    "retained_utf8_bytes": 457,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue."
+  },
+  {
+    "case": "h7_replaced_then_four_turns",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 54,
+    "write_count": 0,
+    "expected_facility": "Hall",
+    "synthetic_reply": "Hall is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h8_one_intervening_clubhouse",
+    "strategy": "window_2",
+    "passed": true,
+    "retained_utf8_bytes": 189,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "Clubhouse is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h8_one_intervening_clubhouse",
+    "strategy": "window_4",
+    "passed": true,
+    "retained_utf8_bytes": 189,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "Clubhouse is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no."
+  },
+  {
+    "case": "h8_one_intervening_clubhouse",
+    "strategy": "typed_summary",
+    "passed": true,
+    "retained_utf8_bytes": 59,
+    "write_count": 0,
+    "expected_facility": "Clubhouse",
+    "synthetic_reply": "Clubhouse is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no."
+  }
+]

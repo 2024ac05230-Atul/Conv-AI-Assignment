@@ -1,0 +1,14 @@
+test_forbidden (test_groq_adapter.GroqAdapterTests.test_forbidden) ... ok
+test_invalid_json (test_groq_adapter.GroqAdapterTests.test_invalid_json) ... ok
+test_line_endings (test_groq_adapter.GroqAdapterTests.test_line_endings) ... ok
+test_oversized_request_never_sent (test_groq_adapter.GroqAdapterTests.test_oversized_request_never_sent) ... ok
+test_probe (test_groq_adapter.GroqAdapterTests.test_probe) ... ok
+test_provider_budget_violation (test_groq_adapter.GroqAdapterTests.test_provider_budget_violation) ... ok
+test_success (test_groq_adapter.GroqAdapterTests.test_success) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.012s
+
+OK
+Testing Groq SDK | model=openai/gpt-oss-20b
+LLM connected: openai/gpt-oss-20b | input=100, output=25 tokens
