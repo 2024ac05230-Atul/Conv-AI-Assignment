@@ -1,0 +1,353 @@
+{
+  "plan_version": "V11-hard-cases-1",
+  "cases": [
+    {
+      "id": "H01",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Book Hall",
+          "contains": "date"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H02",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Reserve the Terrace",
+          "contains": "time"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H03",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Check Clubhouse availability",
+          "contains": "date"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H04",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Book Hall at 09:30",
+          "contains": "date"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H05",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Check Terrace availability on 2026-12-24",
+          "contains": "time"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H06",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Cancel a booking",
+          "contains": "booking ID"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H07",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Create a complaint",
+          "contains": "what needs repair"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H08",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Raise a complaint for water leak",
+          "contains": "facility"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H09",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Check the availability",
+          "contains": "facility"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H10",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Book a facility on 2026-12-24 at 11:00",
+          "contains": "facility"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H11",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Book Clubhouse on 2026-12-24",
+          "contains": "time"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H12",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Check Hall availability at 09:30",
+          "contains": "date"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H13",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and check Hall availability on 2026-12-24 at 12:00",
+          "contains": "INR 2500.00",
+          "also_contains": "is available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H14",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then check Clubhouse availability on 2026-12-25 at 11:00",
+          "contains": "INR 2500.00",
+          "also_contains": "is available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H15",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and check Terrace availability on 2026-12-24 at 09:00",
+          "contains": "INR 2500.00",
+          "also_contains": "is available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H16",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then check Lift availability on 2026-12-25 at 10:00",
+          "contains": "INR 2500.00",
+          "also_contains": "not bookable"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H17",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and book Hall on 2026-12-24 at 13:00",
+          "contains": "INR 2500.00",
+          "also_contains": "Would you like"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H18",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then book Clubhouse on 2026-12-25 at 13:00",
+          "contains": "INR 2500.00",
+          "also_contains": "Would you like"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H19",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and book Terrace on 2026-12-24 at 16:00",
+          "contains": "INR 2500.00",
+          "also_contains": "Would you like"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H20",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then book Hall",
+          "contains": "INR 2500.00",
+          "also_contains": "time"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H21",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and cancel booking",
+          "contains": "INR 2500.00",
+          "also_contains": "booking ID"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H22",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then cancel BKG-UNKNOWN",
+          "contains": "INR 2500.00",
+          "also_contains": "could not find"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H23",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and raise a complaint for water leak in Lift facility",
+          "contains": "INR 2500.00",
+          "also_contains": "Please confirm"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "H24",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues then create a complaint for garbage in Lobby facility",
+          "contains": "INR 2500.00",
+          "also_contains": "Please confirm"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    }
+  ]
+}

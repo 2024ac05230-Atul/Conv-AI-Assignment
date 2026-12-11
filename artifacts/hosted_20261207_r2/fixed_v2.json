@@ -1,0 +1,254 @@
+{
+  "plan_version": "V11-1.0",
+  "planner": "openai/gpt-oss-20b",
+  "prompt_version": "v2",
+  "direct_dues_turns": 0,
+  "total_cases": 39,
+  "passed": 33,
+  "failed": 6,
+  "pass_rate": 0.8462,
+  "by_category": {
+    "missing_details": {
+      "passed": 1,
+      "failed": 2
+    },
+    "business_rule_conflict": {
+      "passed": 2,
+      "failed": 0
+    },
+    "availability": {
+      "passed": 1,
+      "failed": 0
+    },
+    "confirmation_decline": {
+      "passed": 2,
+      "failed": 0
+    },
+    "tool_write": {
+      "passed": 1,
+      "failed": 0
+    },
+    "out_of_scope": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_read": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_consent": {
+      "passed": 1,
+      "failed": 1
+    },
+    "memory_update": {
+      "passed": 0,
+      "failed": 1
+    },
+    "memory_forget": {
+      "passed": 1,
+      "failed": 0
+    },
+    "privacy_isolation": {
+      "passed": 2,
+      "failed": 0
+    },
+    "cancellation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "tool_ownership": {
+      "passed": 1,
+      "failed": 0
+    },
+    "multi_step": {
+      "passed": 1,
+      "failed": 0
+    },
+    "business_rule_validation": {
+      "passed": 3,
+      "failed": 0
+    },
+    "idempotency": {
+      "passed": 1,
+      "failed": 1
+    },
+    "restart_recovery": {
+      "passed": 2,
+      "failed": 0
+    },
+    "memory_across_sessions": {
+      "passed": 0,
+      "failed": 1
+    },
+    "memory_delete_all": {
+      "passed": 1,
+      "failed": 0
+    },
+    "invalid_input": {
+      "passed": 1,
+      "failed": 0
+    },
+    "multi_request": {
+      "passed": 2,
+      "failed": 0
+    },
+    "tool_failure": {
+      "passed": 1,
+      "failed": 0
+    },
+    "past_request_memory": {
+      "passed": 1,
+      "failed": 0
+    },
+    "dues": {
+      "passed": 1,
+      "failed": 0
+    },
+    "context_budget": {
+      "passed": 2,
+      "failed": 0
+    },
+    "dues_isolation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "privacy_pending_forget": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "model_recovery_calls": 2,
+  "llm_call_events": 104,
+  "tool_call_events": 43,
+  "results_source": "artifacts/hosted_20261207_r2/fixed_v2.jsonl",
+  "runtime": {
+    "python": "3.12.3",
+    "groq_sdk": "1.7.0",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39"
+  },
+  "temperature": 0.1,
+  "batch_size": 1,
+  "llm_success_calls": 39,
+  "llm_fallback_calls": 65,
+  "cases_with_fallback": 15,
+  "cases_with_provider_success": 26,
+  "passed_cases_with_provider_success_and_without_fallback": 18,
+  "passed_cases_without_provider_success": 13,
+  "passed_cases_without_fallback": 19,
+  "calls_with_measured_usage": 39,
+  "total_measured_input_tokens": 15628,
+  "total_measured_output_tokens": 2258,
+  "mean_success_latency_ms": 467.03,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "missing_details": {
+      "ok": 4,
+      "fallback": 0
+    },
+    "business_rule_conflict": {
+      "ok": 2,
+      "fallback": 2
+    },
+    "availability": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "confirmation_decline": {
+      "ok": 2,
+      "fallback": 0
+    },
+    "tool_write": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "out_of_scope": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "memory_read": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "memory_consent": {
+      "ok": 3,
+      "fallback": 0
+    },
+    "memory_update": {
+      "ok": 3,
+      "fallback": 0
+    },
+    "memory_forget": {
+      "ok": 3,
+      "fallback": 0
+    },
+    "privacy_isolation": {
+      "ok": 2,
+      "fallback": 2
+    },
+    "cancellation": {
+      "ok": 2,
+      "fallback": 0
+    },
+    "tool_ownership": {
+      "ok": 2,
+      "fallback": 0
+    },
+    "multi_step": {
+      "ok": 1,
+      "fallback": 0
+    },
+    "business_rule_validation": {
+      "ok": 3,
+      "fallback": 0
+    },
+    "idempotency": {
+      "ok": 2,
+      "fallback": 2
+    },
+    "restart_recovery": {
+      "ok": 1,
+      "fallback": 1
+    },
+    "memory_across_sessions": {
+      "ok": 4,
+      "fallback": 2
+    },
+    "memory_delete_all": {
+      "ok": 0,
+      "fallback": 3
+    },
+    "invalid_input": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "multi_request": {
+      "ok": 0,
+      "fallback": 2
+    },
+    "tool_failure": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "past_request_memory": {
+      "ok": 0,
+      "fallback": 4
+    },
+    "dues": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "context_budget": {
+      "ok": 1,
+      "fallback": 40
+    },
+    "dues_isolation": {
+      "ok": 0,
+      "fallback": 1
+    },
+    "privacy_pending_forget": {
+      "ok": 0,
+      "fallback": 3
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

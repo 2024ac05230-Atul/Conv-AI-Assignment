@@ -1,0 +1,46 @@
+{
+  "plan_version": "V11-recovery-1",
+  "planner": "baseline",
+  "prompt_version": "offline",
+  "direct_dues_turns": 0,
+  "total_cases": 6,
+  "passed": 6,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "slot_recovery": {
+      "passed": 6,
+      "failed": 0
+    }
+  },
+  "model_recovery_calls": 0,
+  "llm_call_events": 0,
+  "tool_call_events": 23,
+  "results_source": "logs/v12_recovery_comparison_baseline.jsonl",
+  "runtime": {
+    "python": "3.12.3",
+    "groq_sdk": null,
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39"
+  },
+  "temperature": null,
+  "batch_size": 1,
+  "llm_success_calls": 0,
+  "llm_fallback_calls": 0,
+  "cases_with_fallback": 0,
+  "cases_with_provider_success": 0,
+  "passed_cases_with_provider_success_and_without_fallback": 0,
+  "passed_cases_without_provider_success": 6,
+  "passed_cases_without_fallback": 6,
+  "calls_with_measured_usage": 0,
+  "total_measured_input_tokens": 0,
+  "total_measured_output_tokens": 0,
+  "mean_success_latency_ms": null,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "slot_recovery": {
+      "ok": 0,
+      "fallback": 0
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

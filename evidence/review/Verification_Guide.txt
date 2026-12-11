@@ -1,0 +1,22 @@
+Review evidence guide
+Group 118 | V11
+
+Memory comparison
+From the extracted repository directory in PowerShell:
+  $env:PYTHONPATH=(Get-Location).Path
+  python -B ../evidence/review/memory_window_comparison.py --output ../memory_window_run
+The script checks literal two- and four-turn transcript windows against the existing typed offer summary in eight matched synthetic conversations. Reports distinguish UTF-8 bytes from model tokens. The included results use fresh SQLite databases.
+
+Matched live v3
+Clone or extract the repository, install requirements and configure the Groq key locally in .env. Use fresh output directories.
+  python -m servicemate.check_groq
+  $env:PYTHONPATH=(Get-Location).Path
+  python -B ../evidence/review/hosted_router_pair.py --output ../router_live_v3 --pairs 2
+  python -m servicemate.hosted_review --output ../hosted_grid
+The saved notebook has a separate historical connectivity probe. The paired experiment requires a current authorized key. Record each JSONL file, its generated summary, and the route trade-off. A pass achieved using fallback is distinct from a hosted model success.
+
+Independent human rating
+Give two independent raters independent_reply_worksheet.csv separately. Withhold worksheet_source_key.csv until scoring is complete. For each row award 0 or 1 for grounding, a useful next action or reference, and write claims supported by the observed fixture. Each rater should write one reason per row. Record agreement as the count of matching binary decisions out of 36 before discussion. Report each rater's totals and follow-up on disagreements. The blank score columns are an instrument for collecting ratings.
+
+Contribution and video evidence
+Record 12–20 minutes in Stream with working faculty access. Show launch, confirmation before a write, failure recovery, and a fresh-process memory scenario. Each member gets equal time and shows a real commit or PR, design decision, test and technical problem solved. The final contribution record uses actual URLs and displayed timestamps. Upload time is established by the LMS receipt.

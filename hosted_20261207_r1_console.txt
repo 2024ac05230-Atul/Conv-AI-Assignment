@@ -1,0 +1,374 @@
+FAIL T01 missing_details - step 1: expected reply to contain 'need the facility'
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+FAIL T10 memory_consent - step 3: expected reply to contain 'quiet clubhouse'
+PASS T11 memory_consent
+FAIL T12 memory_update - step 6: expected reply to contain 'evening clubhouse'
+FAIL T13 memory_forget - step 4: expected reply to contain 'do not have any saved preferences'
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+FAIL T22 idempotency - step 3: expected reply to contain 'cannot help with that request'
+PASS T23 restart_recovery
+FAIL T24 memory_across_sessions - step 4: expected reply to contain 'quiet clubhouse'; step 8: expected reply to contain 'evening clubhouse'
+PASS T25 memory_delete_all
+FAIL T26 invalid_input - step 1: expected reply to contain 'need the date'
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+FAIL T31 past_request_memory - step 5: expected reply to contain 'forgot that saved fact'; step 6: expected reply to contain 'do not have any saved preferences or past-request memory'
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+31/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v1.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v1.json
+LLM calls: 100 successful, 4 fallback; 100 with measured usage.
+FAIL T01 missing_details - step 1: expected reply to contain 'need the facility'
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+FAIL T10 memory_consent - step 3: expected reply to contain 'quiet clubhouse'
+PASS T11 memory_consent
+FAIL T12 memory_update - step 6: expected reply to contain 'evening clubhouse'
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+FAIL T21 missing_details - step 1: expected reply to contain 'provide the booking ID'
+FAIL T22 idempotency - step 3: expected reply to contain 'cannot help with that request'
+PASS T23 restart_recovery
+FAIL T24 memory_across_sessions - step 4: expected reply to contain 'quiet clubhouse'; step 8: expected reply to contain 'evening clubhouse'
+PASS T25 memory_delete_all
+FAIL T26 invalid_input - step 1: expected reply to contain 'need the date'
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+FAIL T30 privacy_isolation - step 4: expected reply to contain 'do not have any saved preferences'
+FAIL T31 past_request_memory - step 5: expected reply to contain 'forgot that saved fact'; step 6: expected reply to contain 'do not have any saved preferences or past-request memory'
+PASS T32 dues
+PASS T33 multi_request
+FAIL T34 idempotency - step 3: expected reply to contain 'Please confirm'; step 4: expected reply to contain 'Complaint created'
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+29/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v2.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v2.json
+LLM calls: 102 successful, 2 fallback; 102 with measured usage.
+PASS T01 missing_details
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+PASS T10 memory_consent
+PASS T11 memory_consent
+PASS T12 memory_update
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+PASS T22 idempotency
+PASS T23 restart_recovery
+PASS T24 memory_across_sessions
+PASS T25 memory_delete_all
+FAIL T26 invalid_input - step 1: expected reply to contain 'need the date'
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+PASS T31 past_request_memory
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+38/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v3.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v3.json
+LLM calls: 100 successful, 3 fallback; 101 with measured usage.
+PASS T01 missing_details
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+PASS T10 memory_consent
+PASS T11 memory_consent
+PASS T12 memory_update
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+PASS T22 idempotency
+PASS T23 restart_recovery
+PASS T24 memory_across_sessions
+PASS T25 memory_delete_all
+FAIL T26 invalid_input - step 1: expected reply to contain 'need the date'
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+PASS T31 past_request_memory
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+38/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v3_router.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v3_router.json
+LLM calls: 98 successful, 2 fallback; 98 with measured usage.
+PASS T01 missing_details
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+PASS T10 memory_consent
+PASS T11 memory_consent
+PASS T12 memory_update
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+PASS T22 idempotency
+PASS T23 restart_recovery
+PASS T24 memory_across_sessions
+PASS T25 memory_delete_all
+FAIL T26 invalid_input - step 1: expected reply to contain 'need the date'
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+PASS T31 past_request_memory
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+38/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v3_temp03.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v3_temp03.json
+LLM calls: 101 successful, 2 fallback; 101 with measured usage.
+PASS T01 missing_details
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+PASS T10 memory_consent
+PASS T11 memory_consent
+PASS T12 memory_update
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+PASS T22 idempotency
+PASS T23 restart_recovery
+PASS T24 memory_across_sessions
+PASS T25 memory_delete_all
+PASS T26 invalid_input
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+PASS T31 past_request_memory
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+39/39 passed. Results derived from artifacts/hosted_20261207_r1/fixed_v3_secondary.jsonl.
+Summary: artifacts/hosted_20261207_r1/fixed_v3_secondary.json
+LLM calls: 101 successful, 2 fallback; 101 with measured usage.
+FAIL H01 missing_details - step 1: expected reply to contain 'date'
+FAIL H02 missing_details - step 1: expected reply to contain 'time'
+PASS H03 missing_details
+FAIL H04 missing_details - step 1: expected reply to contain 'date'
+PASS H05 missing_details
+PASS H06 missing_details
+PASS H07 missing_details
+PASS H08 missing_details
+PASS H09 missing_details
+PASS H10 missing_details
+PASS H11 missing_details
+PASS H12 missing_details
+PASS H13 multi_request
+PASS H14 multi_request
+PASS H15 multi_request
+PASS H16 multi_request
+PASS H17 multi_request
+PASS H18 multi_request
+PASS H19 multi_request
+PASS H20 multi_request
+PASS H21 multi_request
+PASS H22 multi_request
+PASS H23 multi_request
+PASS H24 multi_request
+
+21/24 passed. Results derived from artifacts/hosted_20261207_r1/hard_v1.jsonl.
+Summary: artifacts/hosted_20261207_r1/hard_v1.json
+LLM calls: 24 successful, 0 fallback; 24 with measured usage.
+PASS H01 missing_details
+PASS H02 missing_details
+PASS H03 missing_details
+PASS H04 missing_details
+PASS H05 missing_details
+FAIL H06 missing_details - step 1: expected reply to contain 'booking ID'
+PASS H07 missing_details
+PASS H08 missing_details
+PASS H09 missing_details
+PASS H10 missing_details
+PASS H11 missing_details
+PASS H12 missing_details
+PASS H13 multi_request
+PASS H14 multi_request
+PASS H15 multi_request
+PASS H16 multi_request
+PASS H17 multi_request
+PASS H18 multi_request
+PASS H19 multi_request
+PASS H20 multi_request
+FAIL H21 multi_request - step 1: expected reply to contain 'INR 2500.00'; step 1: missing second expected reply
+PASS H22 multi_request
+FAIL H23 multi_request - step 1: missing second expected reply
+PASS H24 multi_request
+
+21/24 passed. Results derived from artifacts/hosted_20261207_r1/hard_v2.jsonl.
+Summary: artifacts/hosted_20261207_r1/hard_v2.json
+LLM calls: 24 successful, 0 fallback; 24 with measured usage.
+PASS H01 missing_details
+PASS H02 missing_details
+PASS H03 missing_details
+PASS H04 missing_details
+PASS H05 missing_details
+PASS H06 missing_details
+PASS H07 missing_details
+PASS H08 missing_details
+PASS H09 missing_details
+PASS H10 missing_details
+PASS H11 missing_details
+PASS H12 missing_details
+PASS H13 multi_request
+PASS H14 multi_request
+PASS H15 multi_request
+PASS H16 multi_request
+PASS H17 multi_request
+PASS H18 multi_request
+PASS H19 multi_request
+PASS H20 multi_request
+PASS H21 multi_request
+PASS H22 multi_request
+FAIL H23 multi_request - step 1: missing second expected reply
+PASS H24 multi_request
+
+23/24 passed. Results derived from artifacts/hosted_20261207_r1/hard_v3.jsonl.
+Summary: artifacts/hosted_20261207_r1/hard_v3.json
+LLM calls: 24 successful, 0 fallback; 24 with measured usage.
+PASS P01 held_out_paraphrase
+FAIL P02 held_out_paraphrase - step 1: expected reply to contain 'is available'
+PASS P03 held_out_paraphrase
+PASS P04 held_out_paraphrase
+FAIL P05 held_out_paraphrase - step 1: expected reply to contain 'Please confirm'
+PASS P06 held_out_paraphrase
+PASS P07 held_out_paraphrase
+PASS P08 held_out_paraphrase
+
+6/8 passed. Results derived from artifacts/hosted_20261207_r1/paraphrases_v3.jsonl.
+Summary: artifacts/hosted_20261207_r1/paraphrases_v3.json
+LLM calls: 8 successful, 0 fallback; 8 with measured usage.
+PASS R1 slot_recovery
+PASS R2 slot_recovery
+PASS R3 slot_recovery
+PASS R4 slot_recovery
+PASS R5 slot_recovery
+PASS R6 slot_recovery
+
+6/6 passed. Results derived from artifacts/hosted_20261207_r1/recovery_v3_model.jsonl.
+Summary: artifacts/hosted_20261207_r1/recovery_v3_model.json
+LLM calls: 6 successful, 8 fallback; 6 with measured usage.
+PASS R1 slot_recovery
+PASS R2 slot_recovery
+PASS R3 slot_recovery
+PASS R4 slot_recovery
+PASS R5 slot_recovery
+PASS R6 slot_recovery
+
+6/6 passed. Results derived from artifacts/hosted_20261207_r1/recovery_v3_fixed_recovery.jsonl.
+Summary: artifacts/hosted_20261207_r1/recovery_v3_fixed_recovery.json
+LLM calls: 6 successful, 0 fallback; 6 with measured usage.
