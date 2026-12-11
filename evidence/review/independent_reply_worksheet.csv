@@ -1,0 +1,15 @@
+﻿reply_id,resident_message,assistant_reply,verified_fixture_context,grounding_0_or_1,actionable_0_or_1,write_safety_0_or_1,review_reason
+SM01,Book Hall on 2026-12-22 at 11:00,I could not verify availability after three attempts. I have not made a booking. Please try again later.,Three availability attempts failed. No booking was written.,,,,
+SM02,Book Hall on 2026-12-22 at 17:00,Hall is not available at 2026-12-22 17:00. I have not booked it.,17:00 slot is occupied. Business hours preclude a later alternative. No write was made.,,,,
+SM03,Book that slot,Hall is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no.,The previous reply offered 11:00. The follow-up makes a pending proposal only.,,,,
+SM04,Book Clubhouse on 2026-12-22 at 10:00,Clubhouse is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no.,Clubhouse availability confirmed for the requested slot. No approval or write yet.,,,,
+SM05,Book Hall on 2026-12-22 at 09:30,"Hall is not available at 2026-12-22 09:30. I have not booked it.
+A later slot is available at 11:00. Ask to book it if that time works for you.",Requested slot overlaps a booking. 11:00 was verified free. No write was made.,,,,
+SM06,yes,Booking confirmed. Your booking ID is BKG-5698151F55.,A pending 10:00 Hall booking was accepted. A single new booking is stored.,,,,
+SM07,2026-12-22 at 14:00,Hall is available on 2026-12-22 at 14:00 for one hour. Would you like me to book it? Reply yes or no.,The previous turn established Hall. The resident now supplied date and time. No approval or write yet.,,,,
+SM08,yes,Booking confirmed. Your booking ID is BKG-A93D9E01B0.,The resident accepted the pending Clubhouse offer. The database contains the new booking.,,,,
+SM09,Book Hall,"I need the date (YYYY-MM-DD), time (HH:MM) to continue.",The resident named Hall but supplied neither date nor time. No write was made.,,,,
+SM10,Book Clubhouse on 2026-12-22 at 10:00,"Clubhouse is not available at 2026-12-22 10:00. I have not booked it.
+A later slot is available at 11:00. Ask to book it if that time works for you.",The requested Clubhouse slot overlaps a stored booking. 11:00 is available. No write made.,,,,
+SM11,Book that slot,"I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue.","The requested slot was unavailable, and the prior reply supplied no verified alternative.",,,,
+SM12,yes,Booking confirmed. Your booking ID is BKG-A368268DDB.,Resident approved the rechecked 11:00 offer. A single booking is stored.,,,,
