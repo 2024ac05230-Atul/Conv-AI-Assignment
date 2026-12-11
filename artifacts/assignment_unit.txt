@@ -1,0 +1,46 @@
+test_alternative_lookup_can_fail_without_claiming_success (test_corner_cases.CornerCases.test_alternative_lookup_can_fail_without_claiming_success) ... ok
+test_backend_failure_at_write_does_not_write (test_corner_cases.CornerCases.test_backend_failure_at_write_does_not_write) ... ok
+test_bad_date_time_and_facility_formats (test_corner_cases.CornerCases.test_bad_date_time_and_facility_formats) ... ok
+test_booking_idempotency_cannot_expose_other_account (test_corner_cases.CornerCases.test_booking_idempotency_cannot_expose_other_account) ... ok
+test_budget_mandatory_exact_bound_and_multibyte (test_corner_cases.CornerCases.test_budget_mandatory_exact_bound_and_multibyte) ... ok
+test_cancel_missing_unknown_foreign_and_declined (test_corner_cases.CornerCases.test_cancel_missing_unknown_foreign_and_declined) ... ok
+test_cancel_validation_failure_and_disappearing_record (test_corner_cases.CornerCases.test_cancel_validation_failure_and_disappearing_record) ... ok
+test_complaint_missing_fields_invalid_facility_and_retry_key (test_corner_cases.CornerCases.test_complaint_missing_fields_invalid_facility_and_retry_key) ... ok
+test_confirmation_resumes_following_queued_action (test_corner_cases.CornerCases.test_confirmation_resumes_following_queued_action) ... ok
+test_corrupt_pending_payload_is_discarded (test_corner_cases.CornerCases.test_corrupt_pending_payload_is_discarded) ... ok
+test_dues_failure_and_no_dues (test_corner_cases.CornerCases.test_dues_failure_and_no_dues) ... ok
+test_empty_scope_and_help (test_corner_cases.CornerCases.test_empty_scope_and_help) ... ok
+test_forget_during_pending_does_not_commit (test_corner_cases.CornerCases.test_forget_during_pending_does_not_commit) ... ok
+test_invalid_provider_payloads_fall_back (test_corner_cases.CornerCases.test_invalid_provider_payloads_fall_back) ... ok
+test_memory_validation_before_permission (test_corner_cases.CornerCases.test_memory_validation_before_permission) ... ok
+test_missing_slots_and_repeated_followup (test_corner_cases.CornerCases.test_missing_slots_and_repeated_followup) ... ok
+test_no_alternative_past_closing_time (test_corner_cases.CornerCases.test_no_alternative_past_closing_time) ... ok
+test_ownership_checked_before_pending_can_move (test_corner_cases.CornerCases.test_ownership_checked_before_pending_can_move) ... ok
+test_preference_consent_decline_and_ambiguous_reply (test_corner_cases.CornerCases.test_preference_consent_decline_and_ambiguous_reply) ... ok
+test_queued_matching_preference_is_removed_on_forget (test_corner_cases.CornerCases.test_queued_matching_preference_is_removed_on_forget) ... ok
+test_router_keeps_combined_requests_in_model_path (test_corner_cases.CornerCases.test_router_keeps_combined_requests_in_model_path) ... ok
+test_slot_boundaries_and_half_hour_overlap (test_corner_cases.CornerCases.test_slot_boundaries_and_half_hour_overlap) ... ok
+test_slot_taken_between_plan_and_confirmation (test_corner_cases.CornerCases.test_slot_taken_between_plan_and_confirmation) ... ok
+test_structured_action_rejects_wrong_shapes (test_corner_cases.CornerCases.test_structured_action_rejects_wrong_shapes) ... ok
+test_transient_retry_can_succeed (test_corner_cases.CornerCases.test_transient_retry_can_succeed) ... ok
+test_unknown_pending_kind_clears_safely (test_corner_cases.CornerCases.test_unknown_pending_kind_clears_safely) ... ok
+test_unrelated_text_cannot_confirm_or_clear_pending (test_corner_cases.CornerCases.test_unrelated_text_cannot_confirm_or_clear_pending) ... ok
+test_forbidden (test_groq_adapter.GroqAdapterTests.test_forbidden) ... ok
+test_invalid_json (test_groq_adapter.GroqAdapterTests.test_invalid_json) ... ok
+test_line_endings (test_groq_adapter.GroqAdapterTests.test_line_endings) ... ok
+test_oversized_request_never_sent (test_groq_adapter.GroqAdapterTests.test_oversized_request_never_sent) ... ok
+test_probe (test_groq_adapter.GroqAdapterTests.test_probe) ... ok
+test_provider_budget_violation (test_groq_adapter.GroqAdapterTests.test_provider_budget_violation) ... ok
+test_success (test_groq_adapter.GroqAdapterTests.test_success) ... ok
+test_observed_conflict_changes_second_model_prompt (test_model_recovery.ModelRecoveryTests.test_observed_conflict_changes_second_model_prompt) ... ok
+test_stop_failure_and_model_disabled (test_model_recovery.ModelRecoveryTests.test_stop_failure_and_model_disabled) ... ok
+test_write_or_out_of_bounds_model_choices_use_safe_fallback (test_model_recovery.ModelRecoveryTests.test_write_or_out_of_bounds_model_choices_use_safe_fallback) ... ok
+test_live_startup_requires_key_and_successful_probe (test_web_routes.WebRoutes.test_live_startup_requires_key_and_successful_probe) ... ok
+test_request_validation_and_conversation (test_web_routes.WebRoutes.test_request_validation_and_conversation) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 5.282s
+
+OK
+Testing Groq SDK | model=openai/gpt-oss-20b
+LLM connected: openai/gpt-oss-20b | input=100, output=25 tokens

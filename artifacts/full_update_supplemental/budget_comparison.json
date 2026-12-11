@@ -1,0 +1,56 @@
+[
+  {
+    "input_bound": 2586,
+    "reply_reserve": 400,
+    "cut": [
+      "history:18",
+      "history:17",
+      "history:16",
+      "history:15",
+      "history:14",
+      "history:13",
+      "history:12",
+      "history:11",
+      "history:10",
+      "history:9",
+      "history:8",
+      "history:7",
+      "history:6",
+      "history:5",
+      "history:4",
+      "history:3",
+      "history:2",
+      "history:1",
+      "history:0"
+    ],
+    "budget_status": "fit",
+    "strategy": "priority"
+  },
+  {
+    "input_bound": 2596,
+    "reply_reserve": 400,
+    "cut": [
+      "history:16",
+      "history:15",
+      "history:14",
+      "history:13",
+      "history:12",
+      "history:11",
+      "history:10",
+      "history:9",
+      "history:8",
+      "history:7",
+      "history:6",
+      "history:5",
+      "history:4",
+      "history:3",
+      "history:2",
+      "history:1",
+      "history:0",
+      "memory:0",
+      "memory:1"
+    ],
+    "budget_status": "fit",
+    "strategy": "history_first"
+  }
+]

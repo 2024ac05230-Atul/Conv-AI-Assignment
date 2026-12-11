@@ -1,0 +1,7 @@
+{"event": "process_check", "result_count": 2, "status": "passed", "timestamp_utc": "2026-12-04T17:05:16.387723+00:00"}
+{"event": "process_check", "result_count": 3, "status": "passed", "timestamp_utc": "2026-12-04T17:05:17.204671+00:00"}
+{"event": "process_check", "result_count": 2, "status": "passed", "timestamp_utc": "2026-12-04T17:05:18.042716+00:00"}
+{"event": "process_check", "result_count": 1, "status": "passed", "timestamp_utc": "2026-12-04T17:05:19.077727+00:00"}
+{"event": "privacy_check", "result_count": 1, "status": "passed", "timestamp_utc": "2026-12-04T17:05:19.083102+00:00"}
+{"budget_status": "fit", "cut": ["history:18", "history:17", "history:16", "history:15", "history:14", "history:13", "history:12", "history:11", "history:10", "history:9", "history:8", "history:7", "history:6", "history:5", "history:4", "history:3", "history:2", "history:1", "history:0"], "event": "budget_comparison", "input_bound": 2586, "reply_reserve": 400, "strategy": "priority", "timestamp_utc": "2026-12-04T17:05:19.084339+00:00"}
+{"budget_status": "fit", "cut": ["history:16", "history:15", "history:14", "history:13", "history:12", "history:11", "history:10", "history:9", "history:8", "history:7", "history:6", "history:5", "history:4", "history:3", "history:2", "history:1", "history:0", "memory:0", "memory:1"], "event": "budget_comparison", "input_bound": 2596, "reply_reserve": 400, "strategy": "history_first", "timestamp_utc": "2026-12-04T17:05:19.084409+00:00"}

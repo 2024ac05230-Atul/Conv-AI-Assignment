@@ -1,0 +1,42 @@
+PASS T01 missing_details
+PASS T02 business_rule_conflict
+PASS T03 availability
+PASS T04 confirmation_decline
+PASS T05 tool_write
+PASS T06 confirmation_decline
+PASS T07 missing_details
+PASS T08 out_of_scope
+PASS T09 memory_read
+PASS T10 memory_consent
+PASS T11 memory_consent
+PASS T12 memory_update
+PASS T13 memory_forget
+PASS T14 privacy_isolation
+PASS T15 cancellation
+PASS T16 tool_ownership
+PASS T17 multi_step
+PASS T18 business_rule_conflict
+PASS T19 business_rule_validation
+PASS T20 business_rule_validation
+PASS T21 missing_details
+PASS T22 idempotency
+PASS T23 restart_recovery
+PASS T24 memory_across_sessions
+PASS T25 memory_delete_all
+PASS T26 invalid_input
+PASS T27 multi_request
+PASS T28 restart_recovery
+PASS T29 tool_failure
+PASS T30 privacy_isolation
+PASS T31 past_request_memory
+PASS T32 dues
+PASS T33 multi_request
+PASS T34 idempotency
+PASS T35 context_budget
+PASS T36 business_rule_validation
+PASS T37 dues_isolation
+PASS T38 context_budget
+PASS T39 privacy_pending_forget
+
+39/39 passed. Results derived from logs/consolidated_offline.jsonl.
+Summary: artifacts/consolidated_offline.json

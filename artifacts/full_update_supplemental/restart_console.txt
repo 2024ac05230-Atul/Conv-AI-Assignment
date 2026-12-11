@@ -1,0 +1,22 @@
+Fresh process, simulated session date 2026-12-04
+Synthetic account handle (do not enter a real name or email): ServiceMate ready (offline rule-based planner). Type /quit to exit.
+You: ServiceMate: May I save that you prefer morning clubhouse for this account? Reply yes or no.
+You: ServiceMate: I saved that preference for this account. You can ask me to forget it at any time.
+You: ServiceMate: Clubhouse is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no.
+You: 
+Fresh process, simulated session date 2026-12-05
+Synthetic account handle (do not enter a real name or email): ServiceMate ready (offline rule-based planner). Type /quit to exit.
+You: ServiceMate: Booking confirmed. Your booking ID is BKG-B0837572C5.
+You: ServiceMate: I remember: preference: morning clubhouse; past request: Booked Clubhouse on 2026-12-22 at 10:00
+You: ServiceMate: May I save that you prefer evening clubhouse for this account? Reply yes or no.
+You: ServiceMate: I saved that preference for this account. You can ask me to forget it at any time.
+You: 
+Fresh process, simulated session date 2026-12-06
+Synthetic account handle (do not enter a real name or email): ServiceMate ready (offline rule-based planner). Type /quit to exit.
+You: ServiceMate: I remember: preference: evening clubhouse; past request: Booked Clubhouse on 2026-12-22 at 10:00
+You: ServiceMate: I forgot that saved fact and removed it from this account's memory.
+You: 
+Fresh process, simulated session date 2026-12-07
+Synthetic account handle (do not enter a real name or email): ServiceMate ready (offline rule-based planner). Type /quit to exit.
+You: ServiceMate: I remember: past request: Booked Clubhouse on 2026-12-22 at 10:00
+You: 
