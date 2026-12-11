@@ -1,0 +1,11 @@
+{
+  "trials": 28,
+  "control_accepted": true,
+  "format_faults": 21,
+  "format_faults_rejected_to_fallback": 21,
+  "format_faults_accepted": [],
+  "bookings_before_yes_max": 0,
+  "business_faults": 6,
+  "business_faults_with_booking_written": [],
+  "success_claim_mismatches": []
+}

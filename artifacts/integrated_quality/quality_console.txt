@@ -1,0 +1,18 @@
+Q1 Resident: Book Clubhouse on 2026-12-22 at 10:00
+ServiceMate: Clubhouse is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no.
+
+Q2 Resident: yes
+ServiceMate: Booking confirmed. Your booking ID is BKG-9AF81506D5.
+
+Q3 Resident: Book Clubhouse on 2026-12-22 at 10:00
+ServiceMate: Clubhouse is not available at 2026-12-22 10:00. I have not booked it.
+A later slot is available at 11:00. Ask to book it if that time works for you.
+
+Q4 Resident: Book Hall on 2026-12-22 at 11:00
+ServiceMate: I could not verify availability after three attempts. I have not made a booking. Please try again later.
+
+Q5 Resident: Book Hall
+ServiceMate: I need the date (YYYY-MM-DD), time (HH:MM) to continue.
+
+Q6 Resident: 2026-12-22 at 14:00
+ServiceMate: Hall is available on 2026-12-22 at 14:00 for one hour. Would you like me to book it? Reply yes or no.

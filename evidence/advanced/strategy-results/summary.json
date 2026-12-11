@@ -1,0 +1,33 @@
+{
+  "recovery": {
+    "earliest_first": {
+      "passes": 8,
+      "cases": 8,
+      "total_candidate_probes": 15,
+      "mean_offer_delay_minutes": 72.0
+    },
+    "latest_first": {
+      "passes": 8,
+      "cases": 8,
+      "total_candidate_probes": 8,
+      "mean_offer_delay_minutes": 84.0
+    }
+  },
+  "retrieval": {
+    "newest_first": {
+      "hit1": 3,
+      "hit3": 5,
+      "queries": 8
+    },
+    "production_overlap": {
+      "hit1": 8,
+      "hit3": 8,
+      "queries": 8
+    },
+    "idf_weighted": {
+      "hit1": 8,
+      "hit3": 8,
+      "queries": 8
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "plan_version": "V11-hard-cases-1",
+  "planner": "offline",
+  "prompt_version": "offline",
+  "direct_dues_turns": 0,
+  "total_cases": 24,
+  "passed": 24,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "missing_details": {
+      "passed": 12,
+      "failed": 0
+    },
+    "multi_request": {
+      "passed": 12,
+      "failed": 0
+    }
+  },
+  "llm_call_events": 0,
+  "tool_call_events": 20,
+  "results_source": "logs\\review_final_hard.jsonl",
+  "runtime": {
+    "python": "3.13.5",
+    "groq_sdk": null,
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "temperature": null,
+  "batch_size": 1,
+  "llm_success_calls": 0,
+  "llm_fallback_calls": 0,
+  "cases_with_fallback": 0,
+  "cases_with_provider_success": 0,
+  "passed_cases_with_provider_success_and_without_fallback": 0,
+  "passed_cases_without_provider_success": 24,
+  "passed_cases_without_fallback": 24,
+  "calls_with_measured_usage": 0,
+  "total_measured_input_tokens": 0,
+  "total_measured_output_tokens": 0,
+  "mean_success_latency_ms": null,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "missing_details": {
+      "ok": 0,
+      "fallback": 0
+    },
+    "multi_request": {
+      "ok": 0,
+      "fallback": 0
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

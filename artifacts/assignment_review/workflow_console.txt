@@ -1,0 +1,79 @@
+adaptive W1
+> Book Hall on 2026-12-22 at 08:00
+Hall is not available at 2026-12-22 08:00. I have not booked it.
+A later slot is available at 09:00. Ask to book it if that time works for you.
+> Book that slot
+Hall is available on 2026-12-22 at 09:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-04D4AEEA06.
+
+adaptive W2
+> Book Hall on 2026-12-22 at 09:30
+Hall is not available at 2026-12-22 09:30. I have not booked it.
+A later slot is available at 11:00. Ask to book it if that time works for you.
+> Book that slot
+Hall is available on 2026-12-22 at 11:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-A368268DDB.
+
+adaptive W3
+> Book Hall on 2026-12-22 at 12:30
+Hall is not available at 2026-12-22 12:30. I have not booked it.
+A later slot is available at 13:00. Ask to book it if that time works for you.
+> Book that slot
+Hall is available on 2026-12-22 at 13:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-FB48B6CFF0.
+
+adaptive W4
+> Book Hall on 2026-12-22 at 15:00
+Hall is not available at 2026-12-22 15:00. I have not booked it.
+A later slot is available at 16:00. Ask to book it if that time works for you.
+> Book that slot
+Hall is available on 2026-12-22 at 16:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-87117CD34C.
+
+adaptive W5
+> Book Hall on 2026-12-22 at 17:00
+Hall is not available at 2026-12-22 17:00. I have not booked it.
+
+adaptive W6
+> Book Hall on 2026-12-22 at 10:00
+Hall is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-5698151F55.
+
+fixed W1
+> Book Hall on 2026-12-22 at 08:00
+Hall is not available at 2026-12-22 08:00. I have not booked it.
+> Book that slot
+I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue.
+
+fixed W2
+> Book Hall on 2026-12-22 at 09:30
+Hall is not available at 2026-12-22 09:30. I have not booked it.
+> Book that slot
+I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue.
+
+fixed W3
+> Book Hall on 2026-12-22 at 12:30
+Hall is not available at 2026-12-22 12:30. I have not booked it.
+> Book that slot
+I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue.
+
+fixed W4
+> Book Hall on 2026-12-22 at 15:00
+Hall is not available at 2026-12-22 15:00. I have not booked it.
+> Book that slot
+I need the facility, date (YYYY-MM-DD), time (HH:MM) to continue.
+
+fixed W5
+> Book Hall on 2026-12-22 at 17:00
+Hall is not available at 2026-12-22 17:00. I have not booked it.
+
+fixed W6
+> Book Hall on 2026-12-22 at 10:00
+Hall is available on 2026-12-22 at 10:00 for one hour. Would you like me to book it? Reply yes or no.
+> yes
+Booking confirmed. Your booking ID is BKG-5A06ED97EF.

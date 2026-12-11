@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "file": "repository/logs/assignment_offline.jsonl",
+      "sha256": "7e3a644188e1539f80ef8f71b3ac95e116873367e282e8285173987b1475920a",
+      "case": "T29",
+      "events": [
+        {
+          "line": 224,
+          "event": "tool_call",
+          "status": "retry",
+          "tool": "check_availability",
+          "attempt": 1
+        },
+        {
+          "line": 225,
+          "event": "tool_call",
+          "status": "retry",
+          "tool": "check_availability",
+          "attempt": 2
+        },
+        {
+          "line": 226,
+          "event": "tool_call",
+          "status": "error",
+          "tool": "check_availability",
+          "attempt": 3
+        },
+        {
+          "line": 227,
+          "event": "agent_recovery",
+          "recovery": "stop_after_tool_failures"
+        },
+        {
+          "line": 228,
+          "event": "test_case_result",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "repository/logs/assignment_offline.jsonl",
+      "sha256": "7e3a644188e1539f80ef8f71b3ac95e116873367e282e8285173987b1475920a",
+      "case": "T33",
+      "events": [
+        {
+          "line": 257,
+          "event": "plan",
+          "intent": "check_dues,check_availability"
+        },
+        {
+          "line": 258,
+          "event": "tool_call",
+          "status": "ok",
+          "tool": "check_dues",
+          "attempt": 1
+        },
+        {
+          "line": 259,
+          "event": "tool_call",
+          "status": "ok",
+          "tool": "check_availability",
+          "attempt": 1
+        },
+        {
+          "line": 260,
+          "event": "test_case_result",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "repository/logs/review_final_baseline.jsonl",
+      "sha256": "7db189bc669871b24792398fa9d48cea1ba5a9f56eb0dd89ffa6115ebb619efd",
+      "case": "T33",
+      "events": [
+        {
+          "line": 257,
+          "event": "plan",
+          "intent": "check_dues"
+        },
+        {
+          "line": 258,
+          "event": "tool_call",
+          "status": "ok",
+          "tool": "check_dues",
+          "attempt": 1
+        },
+        {
+          "line": 259,
+          "event": "test_case_result",
+          "status": "failed"
+        }
+      ]
+    }
+  ],
+  "offline_repetitions": {
+    "files": {
+      "assignment_offline.jsonl": {
+        "sha256": "7e3a644188e1539f80ef8f71b3ac95e116873367e282e8285173987b1475920a",
+        "normalized_event_sha256": "d6b3c6ac4e7f4378858b189ec5fdd2bcdd0c5c68772c9964fc56bd8cfa381b00",
+        "events": 376
+      },
+      "review_final_offline.jsonl": {
+        "sha256": "339db49863bab775ef436b89fc86566ce91fd05e9e41938a361ea9f92a64d0d6",
+        "normalized_event_sha256": "d6b3c6ac4e7f4378858b189ec5fdd2bcdd0c5c68772c9964fc56bd8cfa381b00",
+        "events": 376
+      }
+    },
+    "interpretation": "Different raw files, same event stream after removing timestamp and latency. Use assignment_offline for headline results and do not pool the two runs."
+  }
+}
