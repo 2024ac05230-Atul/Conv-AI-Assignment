@@ -1,0 +1,160 @@
+{
+  "plan_version": "V11-recovery-1",
+  "cases": [
+    {
+      "id": "R1",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-21 at 08:00",
+          "contains": "later slot is available at 09:00"
+        },
+        {
+          "text": "Book that slot",
+          "contains": "Would you like",
+          "also_contains": "09:00"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "seed_bookings": [
+        {
+          "facility": "Hall",
+          "date": "2026-12-21",
+          "time": "08:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "R2",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-22 at 09:30",
+          "contains": "later slot is available at 11:00"
+        },
+        {
+          "text": "Book that slot",
+          "contains": "Would you like",
+          "also_contains": "11:00"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "seed_bookings": [
+        {
+          "facility": "Hall",
+          "date": "2026-12-22",
+          "time": "10:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "R3",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-23 at 12:30",
+          "contains": "later slot is available at 13:00"
+        },
+        {
+          "text": "Book that slot",
+          "contains": "Would you like",
+          "also_contains": "13:00"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "seed_bookings": [
+        {
+          "facility": "Hall",
+          "date": "2026-12-23",
+          "time": "12:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "R4",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-24 at 15:00",
+          "contains": "later slot is available at 16:00"
+        },
+        {
+          "text": "Book that slot",
+          "contains": "Would you like",
+          "also_contains": "16:00"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "seed_bookings": [
+        {
+          "facility": "Hall",
+          "date": "2026-12-24",
+          "time": "15:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "R5",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-25 at 17:00",
+          "contains": "not available",
+          "not_contains": "later slot"
+        }
+      ],
+      "seed_bookings": [
+        {
+          "facility": "Hall",
+          "date": "2026-12-25",
+          "time": "17:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "R6",
+      "category": "slot_recovery",
+      "steps": [
+        {
+          "text": "Book Hall on 2026-12-26 at 10:00",
+          "contains": "Would you like"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "seed_bookings": [],
+      "expected_counts": {
+        "bookings": 1
+      }
+    }
+  ]
+}
