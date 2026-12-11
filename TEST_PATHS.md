@@ -27,7 +27,7 @@ Run `python -m unittest discover -s tests -p test_interrupted_booking.py -v`. Th
 
 ### Booking contention test (Ashish Gupta)
 
-File: tests/test_booking_contention.py (PR #6)
+File: tests/test_booking_contention.py (PR #1)
 
 What it checks: This test simulates two booking requests hitting the database at exactly the same time, with each request using its own SQLite connection. A Barrier ensures both threads start simultaneously, creating a genuine race condition rather than processing one request after the other.
 
@@ -46,7 +46,7 @@ python -m unittest discover -s tests                                    -> 45 te
 
 ### T26 - Handling Invalid Booking Dates (Shaifali Garg)
 
-**Files:** `servicemate/planner.py`, `tests/test_invalid_booking_date.py` (PR #7)
+**Files:** `servicemate/planner.py` (PR #2), `tests/test_invalid_booking_date.py` (uploaded in PR #6)
 
 **Issue:**
 During hosted testing, GPT-OSS 20B consistently failed test case T26. When a resident entered an invalid date such as 2026-13-55, the model incorrectly marked the request as out of scope instead of asking the user to provide a valid date.
@@ -77,9 +77,9 @@ This change prevents simple booking requests with invalid dates from being incor
 
 ### Audit of real hosted runs (Vivek Sharma)
 
-**Tool:** `servicemate/audit_run.py` (PR #8). It compares a saved run log with the test plan and lists missing, unexpected and duplicate cases, and which passes came from the model versus the rule-based fallback.
+**Tool:** `servicemate/audit_run.py` and `tests/test_run_audit.py` (uploaded in PR #6). It compares a saved run log with the test plan and lists missing, unexpected and duplicate cases, and which passes came from the model versus the rule-based fallback.
 
-**Why:** Shaifali's review of PR #8 suggested running it on a real incomplete run. Our hosted runs 2 and 3 hit Groq's free daily token limit, so some results looked complete even though the model had stopped answering.
+**Why:** Shaifali's review suggested running it on a real incomplete run. Our hosted runs 2 and 3 hit Groq's free daily token limit, so some results looked complete even though the model had stopped answering.
 
 **What I found (BITS Prayogshala, 11 Dec 2026):**
 
@@ -88,7 +88,7 @@ This change prevents simple booking requests with invalid dates from being incor
 | Run 3, temperature 0.3 (8 Dec) | 39/39 | 17 (T01-T15, T19, T35) | 22 (T16 onwards) |
 | Run 1, prompt v3 (7 Dec) | 38/39 | 36 | 2 (T18, T22) |
 
-Run 3 looks like 39/39, but from T16 onwards the model was no longer answering and the rule fallback did the work. That is why the report excludes it. Run 1 is a genuine model result; T26 appears in neither list because it failed in that run (fixed later in PR #7).
+Run 3 looks like 39/39, but from T16 onwards the model was no longer answering and the rule fallback did the work. That is why the report excludes it. Run 1 is a genuine model result; T26 appears in neither list because it failed in that run (fixed later by the T26 change above).
 
 **Limitation:** the tool still exits with "OK" when many passes needed the fallback (Shaifali's review point), so someone still has to read the fallback list.
 
