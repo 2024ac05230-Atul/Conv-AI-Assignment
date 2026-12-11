@@ -1,0 +1,118 @@
+{
+  "plan_version": "V11-paraphrases-1",
+  "cases": [
+    {
+      "id": "P01",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "What amount is outstanding on the society account?",
+          "contains": "INR 2500.00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P02",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "Does the community hall have an opening on 2026-12-24 at 15:00?",
+          "contains": "is available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P03",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "I want to put my name down for the Terrace on 2026-12-24 at 15:00.",
+          "contains": "Would you like"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P04",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "I'd like to withdraw a reservation.",
+          "contains": "booking ID"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P05",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "Could you log an issue? The lift door keeps sticking.",
+          "contains": "Please confirm"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P06",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "Please retain my preference for a quiet terrace.",
+          "contains": "May I save"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P07",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "Which personal preferences are stored for this account?",
+          "contains": "saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "P08",
+      "category": "held_out_paraphrase",
+      "steps": [
+        {
+          "text": "Tell me my outstanding balance and check Hall availability on 2026-12-24 at 15:00.",
+          "contains": "is available",
+          "also_contains": "INR 2500.00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    }
+  ]
+}
