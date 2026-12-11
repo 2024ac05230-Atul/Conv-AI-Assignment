@@ -1,0 +1,23 @@
+{
+  "window_2": {
+    "passed": 5,
+    "total": 8,
+    "mean_retained_utf8_bytes": 207.25,
+    "mean_qwen_tokens": 71.38,
+    "mean_harmony_tokens": 59.5
+  },
+  "window_4": {
+    "passed": 6,
+    "total": 8,
+    "mean_retained_utf8_bytes": 298.38,
+    "mean_qwen_tokens": 103.0,
+    "mean_harmony_tokens": 85.5
+  },
+  "typed_summary": {
+    "passed": 8,
+    "total": 8,
+    "mean_retained_utf8_bytes": 41.75,
+    "mean_qwen_tokens": 20.0,
+    "mean_harmony_tokens": 15.5
+  }
+}
