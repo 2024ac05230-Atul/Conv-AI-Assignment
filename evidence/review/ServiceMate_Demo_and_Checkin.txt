@@ -1,0 +1,63 @@
+ServiceMate V11 | Check-in and 16-minute demo
+Group 118 | Leader and LMS uploader: Atul Kumar Goel (2024AC05230)
+
+Check-in workflow
+
+Each member accepts their GitHub invitation and works from the latest main branch under their own account. Start a branch for one real improvement or regression test in the area below. Stage only the files you intentionally changed, run the relevant check, and open a PR into main. Record the PR URL and commit SHA in the contribution matrix after the PR exists. The assigned peer reviewer should leave review feedback or approval on the PR.
+
+Example for a new checkout:
+  git clone https://github.com/2024ac05230-Atul/ServiceMate_Apartment_Society_Helpdesk.git
+  cd ServiceMate_Apartment_Society_Helpdesk
+  git switch <your-branch>
+  git status --short
+  git add -- <files-you-edited>
+  git diff --cached --check
+  python -m unittest discover -s tests -v
+  git commit -m "<describe-the-change>"
+  git push -u origin <your-branch>
+
+Replace the angle-bracket text before running the commands. If a checkout already exists, switch to main and run git pull --ff-only before creating your branch. Use GitHub's Compare & pull request button to request review. Treat main and assignment-1 as shared release refs. Atul coordinates merges and records the exact release commit. Keep the assignment fixture and original logs intact. Use new paths for experiment output. Keep .env, credentials, real personal data and SQLite databases out of Git.
+
+00:00-04:00 | Atul Kumar Goel | 2024AC05230 | 25%
+Branch: atul/dialogue-restart
+Owns: servicemate/agent.py, servicemate/__main__.py, and dialogue or restart assertions in tests/test_corner_cases.py.
+Peer reviewer: Vivek Sharma.
+Demo:
+- Launch the app and briefly introduce the Group 118 / V11 use case.
+- Show your own commit or PR. Explain why the manager persists a pending change and requires explicit approval.
+- Run python -m servicemate.evidence --output artifacts/demo_atul_restart using a fresh output path. Show a fresh process completing the pending action or recalling saved memory.
+- Explain a problem you actually solved, such as losing a queued action across restart. Point to the saved state and the test outcome.
+
+04:00-08:00 | Ashish Gupta | 2025AA05576 | 25%
+Branch: ashish/tool-transactions
+Owns: servicemate/tools.py, servicemate/store.py, and storage or failure assertions in tests/test_corner_cases.py. Coordinate edits to that shared test file with Atul.
+Peer reviewer: Atul Kumar Goel.
+Demo:
+- Show your own commit or PR. Explain why ownership and availability are rechecked before mutation.
+- Run python -m unittest discover -s tests -p test_corner_cases.py -v, or run one of your own targeted tests.
+- Demonstrate a double booking, a cross-account cancellation, or a failed tool write. Show the resulting database assertion or safe reply.
+- Explain the actual defect or edge case you addressed and how the regression verifies it.
+
+08:00-12:00 | Shaifali Garg | 2025AA05574 | 25%
+Branch: shaifali/planner-memory
+Owns: servicemate/planner.py, servicemate/budget.py, servicemate/memory.py, servicemate/models.py, servicemate/prompts/, tests/test_model_recovery.py and tests/test_groq_adapter.py.
+Peer reviewer: Ashish Gupta.
+Demo:
+- Show your own commit or PR and explain one prompt, JSON contract, ranking, or token-budget decision.
+- Run python -m unittest discover -s tests -p test_model_recovery.py -v. Explain how an occupied observation changes the next probe and how the code rejects a write or out-of-list time.
+- Show the 2,600-input / 400-output split and one cut or rejection. Label mocked provider results as mocked. Show a hosted result only if it was actually run and logged.
+- Describe the issue you solved and the measured trade-off or limit.
+
+12:00-16:00 | Vivek Sharma | 2025AA05588 | 25%
+Branch: vivek/evaluation
+Owns: servicemate/web.py, servicemate/web_ui.html, servicemate/evaluate.py, servicemate/hosted_review.py, tests/test_web_routes.py and tests/browser_evidence.mjs.
+Peer reviewer: Shaifali Garg.
+Demo:
+- Show your own commit or PR. Explain the execution trace panel or how the evaluator separates provider success from application success.
+- Run python -m unittest discover -s tests -p test_web_routes.py -v. In the browser, show a booking request, its confirmation and the visible execution trace.
+- Show a verified result from the fixed workload and explain the test or UI problem you actually solved.
+- Close with the release tag and report evidence.
+
+After recording
+
+Record exactly what each student showed and the actual Stream timestamps. Use the four-minute blocks as rehearsal targets and replace them with the final recording times. For each contribution matrix row include BITS ID, actual component, files, test, peer reviewer, commit or PR link, and video timestamps. Test the final Stream link and repository access using the intended faculty access settings before sharing.

@@ -1,0 +1,470 @@
+{
+  "recovery": [
+    {
+      "case": "early_overlap",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": "11:00",
+      "delay_minutes": 90,
+      "candidate_probes": 3
+    },
+    {
+      "case": "early_overlap",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": "11:00",
+      "delay_minutes": 90,
+      "candidate_probes": 1
+    },
+    {
+      "case": "opening",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": "09:00",
+      "delay_minutes": 60,
+      "candidate_probes": 2
+    },
+    {
+      "case": "opening",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": "09:30",
+      "delay_minutes": 90,
+      "candidate_probes": 1
+    },
+    {
+      "case": "late_choice",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": "14:00",
+      "delay_minutes": 60,
+      "candidate_probes": 2
+    },
+    {
+      "case": "late_choice",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": "14:30",
+      "delay_minutes": 90,
+      "candidate_probes": 1
+    },
+    {
+      "case": "closing",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 0
+    },
+    {
+      "case": "closing",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 0
+    },
+    {
+      "case": "repeated_conflict",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 3
+    },
+    {
+      "case": "repeated_conflict",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 3
+    },
+    {
+      "case": "direct",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 0
+    },
+    {
+      "case": "direct",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": null,
+      "delay_minutes": null,
+      "candidate_probes": 0
+    },
+    {
+      "case": "edge_slot",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": "17:00",
+      "delay_minutes": 60,
+      "candidate_probes": 2
+    },
+    {
+      "case": "edge_slot",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": "17:00",
+      "delay_minutes": 60,
+      "candidate_probes": 1
+    },
+    {
+      "case": "half_hour",
+      "policy": "earliest_first",
+      "passed": true,
+      "offered": "16:30",
+      "delay_minutes": 90,
+      "candidate_probes": 3
+    },
+    {
+      "case": "half_hour",
+      "policy": "latest_first",
+      "passed": true,
+      "offered": "16:30",
+      "delay_minutes": 90,
+      "candidate_probes": 1
+    }
+  ],
+  "retrieval": [
+    {
+      "query": "morning preference",
+      "strategy": "newest_first",
+      "target": [
+        "preferred time",
+        "morning"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "query": "morning preference",
+      "strategy": "production_overlap",
+      "target": [
+        "preferred time",
+        "morning"
+      ],
+      "first": [
+        "preferred time",
+        "morning"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "morning preference",
+      "strategy": "idf_weighted",
+      "target": [
+        "preferred time",
+        "morning"
+      ],
+      "first": [
+        "preferred time",
+        "morning"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "quiet clubhouse preference",
+      "strategy": "newest_first",
+      "target": [
+        "preferred clubhouse",
+        "quiet clubhouse"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "query": "quiet clubhouse preference",
+      "strategy": "production_overlap",
+      "target": [
+        "preferred clubhouse",
+        "quiet clubhouse"
+      ],
+      "first": [
+        "preferred clubhouse",
+        "quiet clubhouse"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "quiet clubhouse preference",
+      "strategy": "idf_weighted",
+      "target": [
+        "preferred clubhouse",
+        "quiet clubhouse"
+      ],
+      "first": [
+        "preferred clubhouse",
+        "quiet clubhouse"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "my Terrace booking",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Booked Terrace on 2026-12-22 at 09:00"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": false,
+      "hit3": false
+    },
+    {
+      "query": "my Terrace booking",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Booked Terrace on 2026-12-22 at 09:00"
+      ],
+      "first": [
+        "past request",
+        "Booked Terrace on 2026-12-22 at 09:00"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "my Terrace booking",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Booked Terrace on 2026-12-22 at 09:00"
+      ],
+      "first": [
+        "past request",
+        "Booked Terrace on 2026-12-22 at 09:00"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "my Hall booking",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Booked Hall on 2026-12-22 at 13:00"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "query": "my Hall booking",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Booked Hall on 2026-12-22 at 13:00"
+      ],
+      "first": [
+        "past request",
+        "Booked Hall on 2026-12-22 at 13:00"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "my Hall booking",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Booked Hall on 2026-12-22 at 13:00"
+      ],
+      "first": [
+        "past request",
+        "Booked Hall on 2026-12-22 at 13:00"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "lift complaint",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Created a complaint for Lift"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": false,
+      "hit3": true
+    },
+    {
+      "query": "lift complaint",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Created a complaint for Lift"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lift"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "lift complaint",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Created a complaint for Lift"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lift"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "lobby complaint",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "lobby complaint",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "lobby complaint",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "latest complaint",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "latest complaint",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "latest complaint",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "most recent request",
+      "strategy": "newest_first",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "most recent request",
+      "strategy": "production_overlap",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    },
+    {
+      "query": "most recent request",
+      "strategy": "idf_weighted",
+      "target": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "first": [
+        "past request",
+        "Created a complaint for Lobby"
+      ],
+      "hit1": true,
+      "hit3": true
+    }
+  ]
+}

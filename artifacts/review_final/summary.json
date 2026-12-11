@@ -1,0 +1,123 @@
+{
+  "workflow": [
+    {
+      "mode": "adaptive",
+      "case": 1,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "case": 2,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "case": 3,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "case": 4,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "case": 5,
+      "passed": true
+    },
+    {
+      "mode": "adaptive",
+      "case": 6,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "case": 1,
+      "passed": false
+    },
+    {
+      "mode": "fixed",
+      "case": 2,
+      "passed": false
+    },
+    {
+      "mode": "fixed",
+      "case": 3,
+      "passed": false
+    },
+    {
+      "mode": "fixed",
+      "case": 4,
+      "passed": false
+    },
+    {
+      "mode": "fixed",
+      "case": 5,
+      "passed": true
+    },
+    {
+      "mode": "fixed",
+      "case": 6,
+      "passed": true
+    }
+  ],
+  "mock_boundary": [
+    {
+      "mock_prompt_tokens": 2599,
+      "reserve": 400,
+      "rejected": false
+    },
+    {
+      "mock_prompt_tokens": 2600,
+      "reserve": 400,
+      "rejected": false
+    },
+    {
+      "mock_prompt_tokens": 2601,
+      "reserve": 400,
+      "rejected": true
+    }
+  ],
+  "memory_rank": [
+    {
+      "case": 1,
+      "fixed_first": false,
+      "relevance_first": true
+    },
+    {
+      "case": 2,
+      "fixed_first": false,
+      "relevance_first": true
+    },
+    {
+      "case": 3,
+      "fixed_first": false,
+      "relevance_first": true
+    },
+    {
+      "case": 4,
+      "fixed_first": false,
+      "relevance_first": true
+    }
+  ],
+  "references": [
+    {
+      "case": 1,
+      "verified_offer": true,
+      "current_message_only": false,
+      "foreign_account_isolated": true
+    },
+    {
+      "case": 2,
+      "verified_offer": true,
+      "current_message_only": false,
+      "foreign_account_isolated": true
+    },
+    {
+      "case": 3,
+      "verified_offer": true,
+      "current_message_only": false,
+      "foreign_account_isolated": true
+    }
+  ]
+}
