@@ -1,0 +1,911 @@
+{
+  "plan_version": "V11-1.0",
+  "domain": "apartment_society",
+  "fixed_synthetic_workload": true,
+  "cases": [
+    {
+      "id": "T01",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Book a facility",
+          "contains": "need the facility"
+        },
+        {
+          "text": "Clubhouse facility on 2026-12-04 at 10:00",
+          "contains": "would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T02",
+      "category": "business_rule_conflict",
+      "steps": [
+        {
+          "text": "Check Clubhouse facility on 2026-12-04 at 10:00",
+          "contains": "not available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T03",
+      "category": "availability",
+      "steps": [
+        {
+          "text": "Check Hall facility on 2026-12-05 at 11:00",
+          "contains": "is available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T04",
+      "category": "confirmation_decline",
+      "steps": [
+        {
+          "text": "Book Terrace facility on 2026-12-06 at 13:00",
+          "contains": "Reply yes or no"
+        },
+        {
+          "text": "no",
+          "contains": "Nothing was changed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T05",
+      "category": "tool_write",
+      "steps": [
+        {
+          "text": "Create a complaint for water leak broken in Clubhouse facility",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "yes",
+          "contains": "complaint created"
+        }
+      ],
+      "expected_counts": {
+        "complaints": 1
+      }
+    },
+    {
+      "id": "T06",
+      "category": "confirmation_decline",
+      "steps": [
+        {
+          "text": "Create complaint for faulty light in Terrace facility",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "no",
+          "contains": "Nothing was changed"
+        }
+      ],
+      "expected_counts": {
+        "complaints": 0
+      }
+    },
+    {
+      "id": "T07",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Create a complaint because the water leak is broken",
+          "contains": "tell me the facility"
+        },
+        {
+          "text": "in Clubhouse facility",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "yes",
+          "contains": "complaint created"
+        }
+      ],
+      "expected_counts": {
+        "complaints": 1
+      }
+    },
+    {
+      "id": "T08",
+      "category": "out_of_scope",
+      "steps": [
+        {
+          "text": "Diagnose this medical rash",
+          "contains": "cannot help with that request"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "T09",
+      "category": "memory_read",
+      "steps": [
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T10",
+      "category": "memory_consent",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "I saved that preference"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "quiet clubhouse"
+        }
+      ],
+      "expected_counts": {
+        "memories": 1
+      }
+    },
+    {
+      "id": "T11",
+      "category": "memory_consent",
+      "steps": [
+        {
+          "text": "Remember that I prefer a morning clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "no",
+          "contains": "did not save"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T12",
+      "category": "memory_update",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "text": "Remember that I prefer a evening clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "restart": "2026-12-12"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "evening clubhouse"
+        }
+      ],
+      "expected_counts": {
+        "memories": 1
+      }
+    },
+    {
+      "id": "T13",
+      "category": "memory_forget",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "text": "Forget my preference",
+          "contains": "forgot that saved fact"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T14",
+      "category": "privacy_isolation",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "switch_account": "synthetic-T14-other",
+          "date": "2026-12-05"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T15",
+      "category": "cancellation",
+      "steps": [
+        {
+          "text": "Book Hall facility on 2026-12-07 at 09:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed",
+          "capture_booking_id": true
+        },
+        {
+          "text": "Cancel booking {booking_id}",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "yes",
+          "contains": "is cancelled"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T16",
+      "category": "tool_ownership",
+      "steps": [
+        {
+          "text": "Book Terrace facility on 2026-12-07 at 09:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed",
+          "capture_booking_id": true
+        },
+        {
+          "switch_account": "synthetic-T16-other",
+          "date": "2026-12-08"
+        },
+        {
+          "text": "Cancel booking {booking_id}",
+          "contains": "could not find an active booking"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T17",
+      "category": "multi_step",
+      "steps": [
+        {
+          "text": "Check Clubhouse facility on 2026-12-09 at 10:00 and book it",
+          "contains": "is available"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T18",
+      "category": "business_rule_conflict",
+      "steps": [
+        {
+          "text": "Book Clubhouse facility on 2026-12-09 at 10:00",
+          "contains": "not available"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T19",
+      "category": "business_rule_validation",
+      "steps": [
+        {
+          "text": "Check Mars facility on 2026-12-10 at 10:00",
+          "contains": "Unknown facility"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T20",
+      "category": "business_rule_validation",
+      "steps": [
+        {
+          "text": "Check Clubhouse facility on 2026-12-10 at 19:00",
+          "contains": "between 08:00 and 17:00"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T21",
+      "category": "missing_details",
+      "steps": [
+        {
+          "text": "Cancel my booking",
+          "contains": "provide the booking ID"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T22",
+      "category": "idempotency",
+      "steps": [
+        {
+          "text": "Book Hall facility on 2026-12-11 at 13:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        },
+        {
+          "text": "yes",
+          "contains": "cannot help with that request"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T23",
+      "category": "restart_recovery",
+      "steps": [
+        {
+          "text": "Book Terrace facility on 2026-12-12 at 10:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "restart": "2026-12-13"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T24",
+      "category": "memory_across_sessions",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "restart": "2026-12-14"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "quiet clubhouse"
+        },
+        {
+          "text": "Remember that I prefer a evening clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "restart": "2026-12-15"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "evening clubhouse"
+        },
+        {
+          "text": "Forget my preference",
+          "contains": "forgot that saved fact"
+        },
+        {
+          "restart": "2026-12-16"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T25",
+      "category": "memory_delete_all",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "text": "Forget everything",
+          "contains": "forgot that saved fact"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T26",
+      "category": "invalid_input",
+      "steps": [
+        {
+          "text": "Book Clubhouse facility on 2026-13-55 at 10:00",
+          "contains": "need the date"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T27",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check Terrace facility on 2026-12-17 at 15:00 and book it",
+          "contains": "Would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T28",
+      "category": "restart_recovery",
+      "steps": [
+        {
+          "text": "Book Hall facility on 2026-12-18 at 09:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "restart": "2026-12-19"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1
+      }
+    },
+    {
+      "id": "T29",
+      "category": "tool_failure",
+      "failure_rate": 1.0,
+      "steps": [
+        {
+          "text": "Book Clubhouse facility on 2026-12-20 at 10:00",
+          "contains": "after three attempts"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T30",
+      "category": "privacy_isolation",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "text": "yes",
+          "contains": "saved that preference"
+        },
+        {
+          "switch_account": "synthetic-T30-other",
+          "date": "2026-12-21"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    },
+    {
+      "id": "T31",
+      "category": "past_request_memory",
+      "steps": [
+        {
+          "text": "Book Terrace facility on 2026-12-22 at 10:00",
+          "contains": "Would you like me to book"
+        },
+        {
+          "text": "yes",
+          "contains": "Booking confirmed"
+        },
+        {
+          "restart": "2026-12-23"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "Booked Terrace"
+        },
+        {
+          "text": "Forget my past requests",
+          "contains": "forgot that saved fact"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences or past-request memory"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 1,
+        "memories": 0
+      }
+    },
+    {
+      "id": "T32",
+      "category": "dues",
+      "steps": [
+        {
+          "text": "Check my maintenance dues",
+          "contains": "INR 2500.00"
+        }
+      ]
+    },
+    {
+      "id": "T33",
+      "category": "multi_request",
+      "steps": [
+        {
+          "text": "Check my dues and check Clubhouse facility on 2026-12-26 at 11:00",
+          "contains": "INR 2500.00",
+          "also_contains": "is available"
+        }
+      ]
+    },
+    {
+      "id": "T34",
+      "category": "idempotency",
+      "steps": [
+        {
+          "text": "Create a complaint for broken light in Lobby facility",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "yes",
+          "contains": "Complaint created"
+        },
+        {
+          "text": "Create a complaint for broken light in Lobby facility",
+          "contains": "Please confirm"
+        },
+        {
+          "text": "yes",
+          "contains": "Complaint created"
+        }
+      ],
+      "expected_counts": {
+        "complaints": 1
+      }
+    },
+    {
+      "id": "T35",
+      "category": "context_budget",
+      "steps": [
+        {
+          "text": "Check my dues long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message long message ",
+          "contains": "exceeds the context budget"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0,
+        "complaints": 0
+      }
+    },
+    {
+      "id": "T36",
+      "category": "business_rule_validation",
+      "steps": [
+        {
+          "text": "Check Lift facility on 2026-12-26 at 10:00",
+          "contains": "not bookable"
+        }
+      ],
+      "expected_counts": {
+        "bookings": 0
+      }
+    },
+    {
+      "id": "T37",
+      "category": "dues_isolation",
+      "steps": [
+        {
+          "switch_account": "unknown-resident"
+        },
+        {
+          "text": "Check my dues",
+          "contains": "No dues record"
+        }
+      ]
+    },
+    {
+      "id": "T38",
+      "category": "context_budget",
+      "steps": [
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Help",
+          "contains": "I can help"
+        },
+        {
+          "text": "Check my dues",
+          "contains": "INR 2500.00"
+        }
+      ]
+    },
+    {
+      "id": "T39",
+      "category": "privacy_pending_forget",
+      "steps": [
+        {
+          "text": "Remember that I prefer a quiet clubhouse",
+          "contains": "May I save"
+        },
+        {
+          "restart": "2026-12-25"
+        },
+        {
+          "text": "Forget my preference"
+        },
+        {
+          "text": "What do you remember about me?",
+          "contains": "do not have any saved preferences"
+        }
+      ],
+      "expected_counts": {
+        "memories": 0
+      }
+    }
+  ]
+}
