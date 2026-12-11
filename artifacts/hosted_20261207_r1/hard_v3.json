@@ -1,0 +1,54 @@
+{
+  "plan_version": "V11-hard-cases-1",
+  "planner": "openai/gpt-oss-20b",
+  "prompt_version": "v3",
+  "direct_dues_turns": 0,
+  "total_cases": 24,
+  "passed": 23,
+  "failed": 1,
+  "pass_rate": 0.9583,
+  "by_category": {
+    "missing_details": {
+      "passed": 12,
+      "failed": 0
+    },
+    "multi_request": {
+      "passed": 11,
+      "failed": 1
+    }
+  },
+  "model_recovery_calls": 0,
+  "llm_call_events": 24,
+  "tool_call_events": 20,
+  "results_source": "artifacts/hosted_20261207_r1/hard_v3.jsonl",
+  "runtime": {
+    "python": "3.12.3",
+    "groq_sdk": "1.7.0",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39"
+  },
+  "temperature": 0.1,
+  "batch_size": 1,
+  "llm_success_calls": 24,
+  "llm_fallback_calls": 0,
+  "cases_with_fallback": 0,
+  "cases_with_provider_success": 24,
+  "passed_cases_with_provider_success_and_without_fallback": 23,
+  "passed_cases_without_provider_success": 0,
+  "passed_cases_without_fallback": 23,
+  "calls_with_measured_usage": 24,
+  "total_measured_input_tokens": 9982,
+  "total_measured_output_tokens": 1487,
+  "mean_success_latency_ms": 343.67,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "missing_details": {
+      "ok": 12,
+      "fallback": 0
+    },
+    "multi_request": {
+      "ok": 12,
+      "fallback": 0
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

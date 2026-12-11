@@ -1,0 +1,9 @@
+{"budget_status": "fit", "cut": [], "event": "context_budget", "input_bound": 1439, "reply_reserve": 400, "strategy": "priority", "timestamp_utc": "2026-12-06T02:41:19.035761+00:00", "variant": "V11"}
+{"event": "plan", "input_tokens": 0, "intent": "book", "model_id": "rule-based-v1", "output_tokens": 0, "prompt_version": "offline", "timestamp_utc": "2026-12-06T02:41:19.055923+00:00", "variant": "V11"}
+{"attempt": 1, "event": "tool_call", "latency_ms": 0, "status": "ok", "timestamp_utc": "2026-12-06T02:41:19.064594+00:00", "tool": "check_availability"}
+{"event": "confirmation", "status": "requested", "timestamp_utc": "2026-12-06T02:41:19.069770+00:00", "variant": "V11"}
+{"budget_status": "fit", "cut": [], "event": "context_budget", "input_bound": 1469, "reply_reserve": 400, "strategy": "priority", "timestamp_utc": "2026-12-06T02:41:19.372068+00:00", "variant": "V11"}
+{"attempt": 1, "event": "tool_call", "latency_ms": 14, "status": "ok", "timestamp_utc": "2026-12-06T02:41:19.387350+00:00", "tool": "book_facility"}
+{"event": "tool_outcome", "status": "confirmed", "timestamp_utc": "2026-12-06T02:41:19.393380+00:00", "tool": "book_facility", "variant": "V11"}
+{"budget_status": "fit", "cut": [], "event": "context_budget", "input_bound": 1502, "reply_reserve": 400, "strategy": "priority", "timestamp_utc": "2026-12-06T02:41:19.860973+00:00", "variant": "V11"}
+{"event": "plan", "input_tokens": 0, "intent": "memory_read", "model_id": "rule-based-v1", "output_tokens": 0, "prompt_version": "offline", "timestamp_utc": "2026-12-06T02:41:19.864221+00:00", "variant": "V11"}

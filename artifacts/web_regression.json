@@ -1,0 +1,122 @@
+{
+  "plan_version": "V11-1.0",
+  "planner": "rule-based-v1 (offline; not an LLM)",
+  "prompt_version": "offline",
+  "total_cases": 39,
+  "passed": 39,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "missing_details": {
+      "passed": 3,
+      "failed": 0
+    },
+    "business_rule_conflict": {
+      "passed": 2,
+      "failed": 0
+    },
+    "availability": {
+      "passed": 1,
+      "failed": 0
+    },
+    "confirmation_decline": {
+      "passed": 2,
+      "failed": 0
+    },
+    "tool_write": {
+      "passed": 1,
+      "failed": 0
+    },
+    "out_of_scope": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_read": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_consent": {
+      "passed": 2,
+      "failed": 0
+    },
+    "memory_update": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_forget": {
+      "passed": 1,
+      "failed": 0
+    },
+    "privacy_isolation": {
+      "passed": 2,
+      "failed": 0
+    },
+    "cancellation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "tool_ownership": {
+      "passed": 1,
+      "failed": 0
+    },
+    "multi_step": {
+      "passed": 1,
+      "failed": 0
+    },
+    "business_rule_validation": {
+      "passed": 3,
+      "failed": 0
+    },
+    "idempotency": {
+      "passed": 2,
+      "failed": 0
+    },
+    "restart_recovery": {
+      "passed": 2,
+      "failed": 0
+    },
+    "memory_across_sessions": {
+      "passed": 1,
+      "failed": 0
+    },
+    "memory_delete_all": {
+      "passed": 1,
+      "failed": 0
+    },
+    "invalid_input": {
+      "passed": 1,
+      "failed": 0
+    },
+    "multi_request": {
+      "passed": 2,
+      "failed": 0
+    },
+    "tool_failure": {
+      "passed": 1,
+      "failed": 0
+    },
+    "past_request_memory": {
+      "passed": 1,
+      "failed": 0
+    },
+    "dues": {
+      "passed": 1,
+      "failed": 0
+    },
+    "context_budget": {
+      "passed": 2,
+      "failed": 0
+    },
+    "dues_isolation": {
+      "passed": 1,
+      "failed": 0
+    },
+    "privacy_pending_forget": {
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "llm_call_events": 0,
+  "tool_call_events": 40,
+  "results_source": "/tmp/web-regression-118.jsonl"
+}

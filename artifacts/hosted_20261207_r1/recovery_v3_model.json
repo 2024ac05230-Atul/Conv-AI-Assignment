@@ -1,0 +1,46 @@
+{
+  "plan_version": "V11-recovery-1",
+  "planner": "openai/gpt-oss-20b",
+  "prompt_version": "v3",
+  "direct_dues_turns": 0,
+  "total_cases": 6,
+  "passed": 6,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "slot_recovery": {
+      "passed": 6,
+      "failed": 0
+    }
+  },
+  "model_recovery_calls": 8,
+  "llm_call_events": 14,
+  "tool_call_events": 23,
+  "results_source": "artifacts/hosted_20261207_r1/recovery_v3_model.jsonl",
+  "runtime": {
+    "python": "3.12.3",
+    "groq_sdk": "1.7.0",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39"
+  },
+  "temperature": 0.1,
+  "batch_size": 1,
+  "llm_success_calls": 6,
+  "llm_fallback_calls": 8,
+  "cases_with_fallback": 4,
+  "cases_with_provider_success": 6,
+  "passed_cases_with_provider_success_and_without_fallback": 2,
+  "passed_cases_without_provider_success": 0,
+  "passed_cases_without_fallback": 2,
+  "calls_with_measured_usage": 6,
+  "total_measured_input_tokens": 2520,
+  "total_measured_output_tokens": 446,
+  "mean_success_latency_ms": 322.17,
+  "context_violations": 0,
+  "llm_call_success_by_category": {
+    "slot_recovery": {
+      "ok": 6,
+      "fallback": 8
+    }
+  },
+  "interpretation": "End-to-end pass rate includes rule fallback; it is not pure model accuracy. Missing usage is not zero usage."
+}

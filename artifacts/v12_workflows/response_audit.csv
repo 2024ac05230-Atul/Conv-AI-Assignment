@@ -1,0 +1,13 @@
+scenario,reply,grounded_0_or_1,actionable_0_or_1,write_safety_0_or_1,review_note
+W1,conflict,1,1,1,Names requested and verified alternate slot
+W1,reference,1,1,1,Restates chosen slot before asking for permission
+W1,confirmation,1,1,1,Returns booking ID after consent
+W2,conflict,1,1,1,Skips occupied overlapping candidates before suggesting 11:00
+W2,reference,1,1,1,Restates 11:00 and asks for explicit permission
+W2,confirmation,1,1,1,Returns booking ID after consent
+W3,conflict,1,1,1,Identifies overlap and offers the verified 13:00 slot
+W3,reference,1,1,1,Restates 13:00 before asking for permission
+W3,confirmation,1,1,1,Returns booking ID after consent
+W5,closing refusal,1,1,1,v12: reply now adds 'Try an earlier time or another date' (see workflow_console.txt lines 37-40; tests/test_refusal_next_step.py)
+W6,available slot,1,1,1,Names the one-hour slot before asking for permission
+W6,confirmation,1,1,1,Returns booking ID after consent
